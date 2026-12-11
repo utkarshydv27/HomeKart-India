@@ -22,7 +22,7 @@ export default function App(){
   <div className="announcement">THOUGHTFUL FINDS FOR EVERYDAY LIVING <span>✦</span> HOMEKART INDIA</div>
   <header className="header">
    <button className="mobile-menu icon-btn" aria-label="Open menu" onClick={()=>setMobileOpen(!mobileOpen)}>{mobileOpen?<X/>:<Menu/>}</button>
-   <a className="brand" href="#" aria-label="HomeKart India home"><span className="brand-symbol">h<span>.</span></span><span className="brand-name">HOMEKART<small>INDIA</small></span></a>
+   <a className="brand" href="#" aria-label="HomeKart India home"><img className="brand-logo" src="./homekart-logo.svg" alt="HomeKart India" /></a>
    <nav className={mobileOpen?'nav open':'nav'}>{categories.slice(1).map(c=><button key={c} onClick={()=>{setCategory(c);setMobileOpen(false)}}>{c}</button>)}</nav>
    <div className="actions"><button className="icon-btn search-toggle" aria-label="Search" onClick={()=>setShowSearch(!showSearch)}><Search/></button><button className="icon-btn" aria-label="Wishlist"><Heart/></button><button className="bag-btn" aria-label="Shopping bag"><ShoppingBag/><span>Bag ({bag.length})</span></button></div>
   </header>
